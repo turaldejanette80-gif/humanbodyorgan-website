@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Gallery</title>
+<style>
+body { margin:0; font-family:Arial,sans-serif; background:#f5f5f5; color:#333; }
+header { text-align:center; padding:30px; background:#61045c; color:white; }
+nav { display:flex; justify-content:center; background:#333; padding:10px 0; }
+nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+.content { max-width:1000px; margin:30px auto; padding:0 20px; }
+.gallery { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.card { background:white; padding:10px; border-radius:10px; width:220px; box-shadow:0 2px 5px rgba(0,0,0,0.1); text-align:center; }
+.card img { width:100%; border-radius:8px; margin-bottom:10px; }
+footer { text-align:center; padding:15px; background:#333; color:white; margin-top:40px; }
+@media(max-width:768px){ .gallery { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Gallery</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="organs.html">Organs</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="content">
+  <div class="gallery">
+    <div class="card">
+      <img src="download.jpg" alt="Brain">
+      <p>Brain</p>
+    </div>
+    <div class="card">
+      <img src="human-heart-anatomy-stockcake.webp" alt="Heart">
+      <p>Heart</p>
+    </div>
+    <div class="card">
+      <img src="images.jpg" alt="Lungs">
+      <p>Lungs</p>
+    </div>
+    <div class="card">
+      <img src="images (1).jpg" alt="Stomach">
+      <p>Stomach</p>
+    </div>
+    <div class="card">
+      <img src="images (2).jpg" alt="Liver">
+      <p>Liver</p>
+    </div>
+   
+<!-- FOOTER -->
+<div style="background:#b603a7; color:white; text-align:center; padding:10px;">
+<p>© 2026 Human Body Organs Website</p>
+</div>
+
+</body>
+</html>
